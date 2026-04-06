@@ -1,0 +1,15 @@
+# Brain data (personal, not committed)
+brain/
+embeddings.json
+knowledge_graph.json
+graph.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
